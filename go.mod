@@ -16,11 +16,11 @@
 
 module github.com/apache/arrow-go/v18
 
-go 1.24.0
+go 1.25
 
 require (
 	github.com/andybalholm/brotli v1.2.0
-	github.com/apache/thrift v0.22.0
+	github.com/apache/thrift v0.23.0
 	github.com/cespare/xxhash/v2 v2.3.0
 	github.com/docopt/docopt-go v0.0.0-20180111231733-ee0de3bc6815
 	github.com/goccy/go-json v0.10.5
